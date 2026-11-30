@@ -15,11 +15,11 @@ export default function Hero() {
       <div className="lg:hidden pt-20 pb-12 flex flex-col">
         
         {/* Mobile Vehicle Image Showcase: Car and Truck 100% visible */}
-        <div className="relative w-full aspect-[16/9.5] sm:aspect-[16/9] bg-[#07080a] overflow-hidden">
+        <div className="relative w-full aspect-[4/3] sm:aspect-[16/10] bg-[#07080a] overflow-hidden">
           <img
-            src="/images/hero-guincho-rf-original.png"
+            src="/images/hero-guincho-enviado.png"
             alt="Guincho RF transportando um carro em Santo André - SP"
-            className="w-full h-full object-cover object-[52%_center] filter brightness-[0.98]"
+            className="w-full h-full object-cover object-center filter brightness-[0.98]"
             loading="eager"
           />
 
@@ -147,9 +147,9 @@ export default function Hero() {
         {/* Full Desktop Panoramic Background with Truck AND Car clearly visible */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/hero-guincho-rf-original.png"
+            src="/images/hero-guincho-enviado.png"
             alt="Guincho RF transportando um carro em Santo André - SP"
-            className="absolute right-0 top-0 w-[70%] xl:w-[82%] max-w-none h-full object-cover object-center filter brightness-[0.98]"
+            className="absolute inset-0 w-full h-full object-cover object-center filter brightness-[0.98]"
             loading="eager"
           />
 
