@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { Award, CheckCircle2, Phone, MapPin } from 'lucide-react';
 import { businessInfo } from '../data/content';
 
@@ -29,7 +29,7 @@ export default function About() {
                     <Award className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-white text-sm">Compromisso e Confiança</h4>
+                    <h3 className="font-bold text-white text-sm">Compromisso e Confiança</h3>
                     <p className="text-xs text-neutral-300">Cuidado e atenção no transporte do seu veículo.</p>
                   </div>
                 </div>
@@ -62,7 +62,15 @@ export default function About() {
             </p>
 
             <p className="mt-3 text-neutral-300 text-base leading-relaxed">
+              Além do reboque e da remoção de veículos, o <strong className="text-white">Guincho RF</strong> realiza o transporte de veículos especiais destinados a exposições e eventos, com cuidado, segurança e profissionalismo em cada operação.
+            </p>
+
+            <p className="mt-3 text-neutral-300 text-base leading-relaxed">
               Com nota <strong className="text-white">{businessInfo.rating}</strong> e <strong className="text-white">{businessInfo.reviewCount} avaliações</strong> no Google, a empresa é reconhecida pela pontualidade, pelo profissionalismo e pelo cuidado com o veículo. O atendimento prioriza a clareza no orçamento e a tranquilidade do cliente em cada chamado.
+            </p>
+
+            <p className="mt-3 text-neutral-300 text-base leading-relaxed">
+              {businessInfo.serviceArea}
             </p>
 
             {/* Pillars Grid */}
@@ -70,7 +78,7 @@ export default function About() {
               <div className="flex items-start gap-3 bg-neutral-900/80 p-3.5 rounded-xl border border-neutral-800">
                 <CheckCircle2 className="w-5 h-5 text-[#E51920] flex-shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-bold text-white text-sm">Atendimento Rápido</h4>
+                  <h3 className="font-bold text-white text-sm">Atendimento Rápido</h3>
                   <p className="text-xs text-neutral-400 mt-0.5">Resposta ágil e eficiente para socorrer seu veículo.</p>
                 </div>
               </div>
@@ -78,7 +86,7 @@ export default function About() {
               <div className="flex items-start gap-3 bg-neutral-900/80 p-3.5 rounded-xl border border-neutral-800">
                 <CheckCircle2 className="w-5 h-5 text-[#E51920] flex-shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-bold text-white text-sm">Pontualidade</h4>
+                  <h3 className="font-bold text-white text-sm">Pontualidade</h3>
                   <p className="text-xs text-neutral-400 mt-0.5">Compromisso com o horário combinado com o cliente.</p>
                 </div>
               </div>
@@ -86,7 +94,7 @@ export default function About() {
               <div className="flex items-start gap-3 bg-neutral-900/80 p-3.5 rounded-xl border border-neutral-800">
                 <CheckCircle2 className="w-5 h-5 text-[#E51920] flex-shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-bold text-white text-sm">Profissionalismo</h4>
+                  <h3 className="font-bold text-white text-sm">Profissionalismo</h3>
                   <p className="text-xs text-neutral-400 mt-0.5">Atendimento cordial, educado e atencioso do início ao fim.</p>
                 </div>
               </div>
@@ -94,7 +102,7 @@ export default function About() {
               <div className="flex items-start gap-3 bg-neutral-900/80 p-3.5 rounded-xl border border-neutral-800">
                 <CheckCircle2 className="w-5 h-5 text-[#E51920] flex-shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-bold text-white text-sm">Segurança e Preço Justo</h4>
+                  <h3 className="font-bold text-white text-sm">Segurança e Preço Justo</h3>
                   <p className="text-xs text-neutral-400 mt-0.5">Cuidado com o veículo e valores acessíveis e transparentes.</p>
                 </div>
               </div>

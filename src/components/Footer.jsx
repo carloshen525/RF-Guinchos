@@ -19,7 +19,7 @@ export default function Footer() {
               <Logo size="large" />
             </a>
             <p className="text-neutral-400 text-sm leading-relaxed mb-6">
-              Serviço de reboque e transporte de veículos em Santo André - SP e região. Atendimento rápido, pontual e com cuidado com o seu veículo, reconhecido por clientes no Google.
+              Guincho e reboque em Santo André, ABCDM, Baixada Santista e Interior de São Paulo. Atendimento rápido, pontual e com cuidado com o seu veículo, inclusive no transporte de veículos especiais para exposições e eventos. Reconhecido por clientes no Google.
             </p>
             <div className="flex items-center gap-3">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/50 border border-emerald-800/40 text-emerald-400 text-xs font-semibold">
@@ -31,9 +31,9 @@ export default function Footer() {
 
           {/* Quick Nav */}
           <div className="lg:col-span-2">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white mb-4 font-['Montserrat',sans-serif]">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-white mb-4 font-['Montserrat',sans-serif]">
               Navegação
-            </h4>
+            </h3>
             <ul className="space-y-2.5">
               {navLinks.map((link) => (
                 <li key={link.label}>
@@ -50,9 +50,9 @@ export default function Footer() {
 
           {/* Services list */}
           <div className="lg:col-span-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white mb-4 font-['Montserrat',sans-serif]">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-white mb-4 font-['Montserrat',sans-serif]">
               Serviços
-            </h4>
+            </h3>
             <ul className="space-y-2.5">
               {vehiclesServed.map((v) => (
                 <li key={v.id}>
@@ -69,9 +69,9 @@ export default function Footer() {
 
           {/* Direct Contact & Address */}
           <div className="lg:col-span-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-white mb-4 font-['Montserrat',sans-serif]">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-white mb-4 font-['Montserrat',sans-serif]">
               Atendimento Imediato
-            </h4>
+            </h3>
             
             <div className="space-y-3">
               <a
@@ -117,7 +117,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400">
-          <p>© {currentYear} Guincho RF — Santo André e Região. Todos os direitos reservados.</p>
+          <p>© {currentYear} Guincho RF — Santo André, ABCDM, Baixada Santista e Interior de SP. Todos os direitos reservados.</p>
           <p className="flex items-center gap-1.5 text-neutral-400">
             <span>Reboque e transporte de veículos com atendimento de confiança.</span>
           </p>

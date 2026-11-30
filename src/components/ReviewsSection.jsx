@@ -118,19 +118,19 @@ export default function ReviewsSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12 max-w-5xl mx-auto">
           <div className="bg-neutral-900/60 border border-neutral-800 rounded-2xl p-5 text-center">
             <ShieldCheck className="w-8 h-8 text-[#E51920] mx-auto mb-3" />
-            <h4 className="font-bold text-white text-base">Cuidado com o Veículo</h4>
+            <h3 className="font-bold text-white text-base">Cuidado com o Veículo</h3>
             <p className="text-xs text-neutral-400 mt-1">Segurança e atenção ao seu veículo durante todo o transporte.</p>
           </div>
 
           <div className="bg-neutral-900/60 border border-neutral-800 rounded-2xl p-5 text-center">
             <HeartHandshake className="w-8 h-8 text-[#E51920] mx-auto mb-3" />
-            <h4 className="font-bold text-white text-base">Atendimento Cordial</h4>
+            <h3 className="font-bold text-white text-base">Atendimento Cordial</h3>
             <p className="text-xs text-neutral-400 mt-1">Equipe educada e atenciosa, inclusive à noite e nos finais de semana.</p>
           </div>
 
           <div className="bg-neutral-900/60 border border-neutral-800 rounded-2xl p-5 text-center">
             <BadgePercent className="w-8 h-8 text-[#E51920] mx-auto mb-3" />
-            <h4 className="font-bold text-white text-base">Preço Justo</h4>
+            <h3 className="font-bold text-white text-base">Preço Justo</h3>
             <p className="text-xs text-neutral-400 mt-1">Valores acessíveis e transparentes, aprovados antes do atendimento.</p>
           </div>
         </div>

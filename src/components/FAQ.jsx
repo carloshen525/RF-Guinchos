@@ -28,7 +28,7 @@ export default function FAQ() {
           </h2>
 
           <p className="mt-3 text-base sm:text-lg text-neutral-300 leading-relaxed font-normal">
-            Tire suas dúvidas sobre o guincho em Santo André e região.
+            Tire suas dúvidas sobre guincho, reboque e transporte de veículos em Santo André, ABCDM, Baixada Santista e Interior de São Paulo.
           </p>
         </div>
 
@@ -69,7 +69,7 @@ export default function FAQ() {
         {/* Still have questions card */}
         <div className="mt-12 p-6 rounded-2xl bg-neutral-900 border border-neutral-800 text-center flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-left">
-            <h4 className="font-bold text-white text-base">Ainda com alguma dúvida?</h4>
+            <h3 className="font-bold text-white text-base">Ainda com alguma dúvida?</h3>
             <p className="text-xs text-neutral-400 mt-0.5">
               Nossa equipe está disponível no WhatsApp e telefone para te atender.
             </p>
@@ -89,4 +89,3 @@ export default function FAQ() {
     </section>
   );
 }
-

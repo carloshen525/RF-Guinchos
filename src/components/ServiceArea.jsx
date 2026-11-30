@@ -13,7 +13,7 @@ export default function ServiceArea() {
       <div className="absolute inset-0 opacity-20 pointer-events-none">
         <img 
           src="/images/hero-user-provided.jpeg" 
-          alt="Caminhão de reboque em rodovia" 
+          alt="Caminhão de reboque do Guincho RF em Santo André - SP" 
           className="w-full h-full object-cover object-center filter grayscale contrast-125"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a0c10] via-[#0a0c10]/80 to-[#0a0c10]" />
@@ -31,11 +31,11 @@ export default function ServiceArea() {
           </div>
 
           <h2 className="text-3xl sm:text-4xl lg:text-[42px] font-black font-['Montserrat',sans-serif] tracking-tight text-white uppercase leading-tight">
-            Santo André e região
+            Santo André, ABCDM, Baixada Santista e Interior de SP
           </h2>
 
           <p className="mt-3 text-base sm:text-lg text-neutral-300 leading-relaxed font-normal">
-            Chegamos até você com rapidez e segurança. Nossa base fica na Vila Marina, em Santo André - SP, e atendemos toda a cidade.
+            Atendemos Santo André, ABCDM, Baixada Santista e Interior de São Paulo. Nossa base fica na Vila Marina, em Santo André - SP, com atendimento em toda a cidade e transporte de veículos combinado para as demais regiões.
           </p>
         </div>
 

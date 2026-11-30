@@ -64,7 +64,7 @@ export default function WhyChooseUs() {
           <div className="flex items-center gap-3 text-left">
             <ShieldCheck className="w-8 h-8 text-[#E51920] flex-shrink-0" />
             <div>
-              <h4 className="font-bold text-white text-sm">Orçamento claro e sem surpresas</h4>
+              <h3 className="font-bold text-white text-sm">Orçamento claro e sem surpresas</h3>
               <p className="text-xs text-neutral-400">Você recebe o valor antes do atendimento e conta com cuidado total com o veículo.</p>
             </div>
           </div>
@@ -79,4 +79,3 @@ export default function WhyChooseUs() {
     </section>
   );
 }
-

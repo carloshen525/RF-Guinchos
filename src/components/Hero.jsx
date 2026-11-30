@@ -18,7 +18,7 @@ export default function Hero() {
         <div className="relative w-full aspect-[16/9.5] sm:aspect-[16/9] bg-[#07080a] overflow-hidden">
           <img
             src="/images/hero-guincho-rf-original.png"
-            alt="Guincho RF transportando um carro em rodovia"
+            alt="Guincho RF transportando um carro em Santo André - SP"
             className="w-full h-full object-cover object-[52%_center] filter brightness-[0.98]"
             loading="eager"
           />
@@ -35,13 +35,13 @@ export default function Hero() {
           <h1 className="text-[26px] sm:text-3xl font-black font-['Montserrat',sans-serif] tracking-tight text-white uppercase leading-[1.12]">
             REBOQUE EM{' '}
             <span className="text-[#E51920] block relative mt-0.5">
-              SANTO ANDRÉ E REGIÃO
+              SANTO ANDRÉ
             </span>
           </h1>
 
           {/* Subtitle */}
           <p className="mt-2 text-xs sm:text-sm text-neutral-200 font-normal leading-relaxed">
-            Precisou de ajuda com seu veículo? O Guincho RF oferece atendimento rápido e seguro para reboque e transporte de veículos.
+            {businessInfo.serviceArea} Guincho e reboque de veículos com atendimento rápido e seguro.
           </p>
 
           {/* Google rating */}
@@ -77,13 +77,13 @@ export default function Hero() {
               </span>
             </div>
 
-            {/* Badge 3: Santo André e região */}
+            {/* Badge 3: ABCDM, Baixada e Interior */}
             <div className="flex flex-col items-center text-center">
               <div className="w-8 h-8 rounded-full border-2 border-[#E51920] flex items-center justify-center text-[#E51920] bg-black/40 mb-1.5 shadow-sm">
                 <MapPin className="w-4 h-4 stroke-[2.5]" />
               </div>
               <span className="text-[11px] font-bold text-white leading-tight">
-                Santo André e região
+                ABCDM, Baixada e Interior
               </span>
             </div>
 
@@ -148,7 +148,7 @@ export default function Hero() {
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
             src="/images/hero-guincho-rf-original.png"
-            alt="Guincho RF transportando um carro em rodovia"
+            alt="Guincho RF transportando um carro em Santo André - SP"
             className="absolute right-0 top-0 w-[70%] xl:w-[82%] max-w-none h-full object-cover object-center filter brightness-[0.98]"
             loading="eager"
           />
@@ -178,13 +178,13 @@ export default function Hero() {
             <h1 className="text-4xl lg:text-[46px] xl:text-[52px] font-black font-['Montserrat',sans-serif] tracking-tight text-white uppercase leading-[1.08] drop-shadow-md">
               REBOQUE EM{' '}
               <span className="text-[#E51920] block relative mt-1">
-                SANTO ANDRÉ E REGIÃO
+                SANTO ANDRÉ
               </span>
             </h1>
 
             {/* Subtitle */}
             <p className="mt-4 text-sm sm:text-base lg:text-[17px] text-white font-normal leading-relaxed drop-shadow">
-              Precisou de ajuda com seu veículo? O Guincho RF oferece atendimento rápido e seguro para reboque e transporte de veículos.
+              {businessInfo.serviceArea} Guincho e reboque de veículos com atendimento rápido e seguro.
             </p>
 
             {/* Google rating */}
@@ -228,8 +228,8 @@ export default function Hero() {
                   <MapPin className="w-4 h-4 stroke-[2.5]" />
                 </div>
                 <div className="text-xs font-semibold leading-tight text-neutral-100">
-                  <span>Santo André</span>
-                  <span className="block font-bold">e região</span>
+                  <span>ABCDM, Baixada</span>
+                  <span className="block font-bold">e Interior de SP</span>
                 </div>
               </div>
 
@@ -288,3 +288,4 @@ export default function Hero() {
     </section>
   );
 }
+

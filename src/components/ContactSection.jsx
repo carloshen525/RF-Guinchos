@@ -22,7 +22,7 @@ export default function ContactSection() {
           </h2>
 
           <p className="mt-3 text-base sm:text-lg text-neutral-300 leading-relaxed font-normal">
-            Fale com o Guincho RF e receba atendimento rápido e seguro em Santo André e região.
+            Fale com o Guincho RF e receba atendimento rápido e seguro em Santo André, ABCDM, Baixada Santista e Interior de São Paulo.
           </p>
         </div>
 

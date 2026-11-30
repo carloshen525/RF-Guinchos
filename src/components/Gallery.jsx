@@ -5,12 +5,52 @@ import { galleryPhotos } from '../data/content';
 export default function Gallery() {
   const [activeIndex, setActiveIndex] = useState(null);
   const activePhoto = activeIndex !== null ? galleryPhotos[activeIndex] : null;
+  const primaryPhotos = galleryPhotos.filter((photo) => !photo.exhibition);
+  const exhibitionPhotos = galleryPhotos.filter((photo) => photo.exhibition);
 
   const closeLightbox = () => setActiveIndex(null);
   const showPrevious = () =>
     setActiveIndex((current) => (current - 1 + galleryPhotos.length) % galleryPhotos.length);
   const showNext = () =>
     setActiveIndex((current) => (current + 1) % galleryPhotos.length);
+  const openPhoto = (photo) => setActiveIndex(galleryPhotos.indexOf(photo));
+
+  const photoTile = (photo, extraClass = '') => (
+    <figure
+      key={photo.src}
+      className={`group relative overflow-hidden rounded-2xl border border-neutral-800 bg-neutral-900/70 shadow-lg shadow-black/30 transition-colors duration-300 hover:border-[#E51920]/70 ${extraClass}`}
+    >
+      <button
+        type="button"
+        onClick={() => openPhoto(photo)}
+        className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E51920] focus-visible:ring-inset"
+        aria-label={`Ampliar foto: ${photo.alt}`}
+      >
+        <img
+          src={photo.src}
+          alt={photo.alt}
+          width={photo.width}
+          height={photo.height}
+          loading="lazy"
+          decoding="async"
+          className="block w-full h-auto"
+        />
+
+        <span className="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-black/60 border border-white/15 text-white backdrop-blur-sm transition-colors group-hover:bg-[#E51920] group-hover:border-[#E51920]">
+          <Maximize2 className="w-4 h-4" />
+        </span>
+
+        <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-4 pt-10 pb-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+          <span className="text-xs sm:text-sm font-bold text-white leading-snug">
+            {photo.caption}
+          </span>
+          <span className="text-[10px] font-semibold uppercase tracking-wider text-neutral-300 whitespace-nowrap">
+            Ampliar
+          </span>
+        </span>
+      </button>
+    </figure>
+  );
 
   useEffect(() => {
     if (activeIndex === null) return undefined;
@@ -54,44 +94,42 @@ export default function Gallery() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4 sm:gap-5 items-start">
-          {galleryPhotos.map((photo, index) => (
-            <figure
-              key={photo.src}
-              className={`group relative overflow-hidden rounded-2xl border border-neutral-800 bg-neutral-900/70 shadow-lg shadow-black/30 transition-colors duration-300 hover:border-[#E51920]/70 ${
-                index < 2 ? 'lg:col-span-3' : 'lg:col-span-2'
-              } ${index === galleryPhotos.length - 1 ? 'sm:col-span-2 lg:col-span-2' : ''}`}
-            >
-              <button
-                type="button"
-                onClick={() => setActiveIndex(index)}
-                className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E51920] focus-visible:ring-inset"
-                aria-label={`Ampliar foto: ${photo.alt}`}
-              >
-                <img
-                  src={photo.src}
-                  alt={photo.alt}
-                  width={photo.width}
-                  height={photo.height}
-                  loading="lazy"
-                  decoding="async"
-                  className="block w-full h-auto"
-                />
+          {primaryPhotos.map((photo, index) =>
+            photoTile(
+              photo,
+              `${index < 2 ? 'lg:col-span-3' : 'lg:col-span-2'} ${
+                index === primaryPhotos.length - 1 ? 'sm:col-span-2 lg:col-span-2' : ''
+              }`
+            )
+          )}
+        </div>
 
-                <span className="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-black/60 border border-white/15 text-white backdrop-blur-sm transition-colors group-hover:bg-[#E51920] group-hover:border-[#E51920]">
-                  <Maximize2 className="w-4 h-4" />
-                </span>
+        <div id="exposicoes" className="mt-14 sm:mt-16 scroll-mt-24">
+          <div className="max-w-3xl mb-8">
+            <div className="inline-flex items-center gap-2 mb-2">
+              <span className="w-2 h-2 rounded-full bg-[#E51920]" />
+              <span className="text-xs sm:text-sm font-extrabold tracking-widest text-[#E51920] uppercase font-['Montserrat',sans-serif]">
+                EXPOSIÇÕES E EVENTOS
+              </span>
+            </div>
 
-                <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 px-4 pt-10 pb-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
-                  <span className="text-xs sm:text-sm font-bold text-white leading-snug">
-                    {photo.caption}
-                  </span>
-                  <span className="text-[10px] font-semibold uppercase tracking-wider text-neutral-300 whitespace-nowrap">
-                    Ampliar
-                  </span>
-                </span>
-              </button>
-            </figure>
-          ))}
+            <h3 className="text-2xl sm:text-3xl font-black font-['Montserrat',sans-serif] tracking-tight text-white uppercase leading-tight">
+              Transporte de veículos especiais
+            </h3>
+
+            <p className="mt-3 text-base sm:text-lg text-neutral-300 leading-relaxed font-normal">
+              Realizamos o transporte de veículos especiais destinados a exposições e eventos, com cuidado,
+              segurança e profissionalismo em cada operação.
+            </p>
+          </div>
+
+          <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 sm:gap-5">
+            {exhibitionPhotos.map((photo) => (
+              <div key={photo.src} className="mb-4 sm:mb-5 break-inside-avoid">
+                {photoTile(photo)}
+              </div>
+            ))}
+          </div>
         </div>
       </div>
 

@@ -48,7 +48,7 @@ export default function QuickContactBanner() {
               GUINCHO RF
             </span>
             <span className="text-xs sm:text-sm text-red-100 font-medium hidden sm:block">
-              Atendimento rápido e seguro em Santo André e região.
+              Atendimento em Santo André, ABCDM, Baixada Santista e Interior de SP.
             </span>
           </div>
 

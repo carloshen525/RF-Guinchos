@@ -5,14 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     
     <!-- SEO Primary Meta Tags -->
-    <title>Guincho RF | Reboque em Santo André - SP</title>
-    <meta name="title" content="Guincho RF | Reboque em Santo André - SP" />
-    <meta name="description" content="Guincho RF: serviço de reboque em Santo André - SP, com nota 5,0 e 401 avaliações. Atendimento rápido e seguro até às 23h30. Ligue (11) 96459-1355." />
-    <meta name="keywords" content="guincho Santo André, reboque Santo André, guincho Vila Marina, guincho noturno Santo André, serviço de reboque Santo André, guincho ABC" />
+    <title>Guincho RF | Reboque e Transporte de Veículos em Santo André e Região</title>
+    <meta name="title" content="Guincho RF | Reboque e Transporte de Veículos em Santo André e Região" />
+    <meta name="description" content="Guincho RF: serviços de guincho, reboque, remoção e transporte de veículos em Santo André, ABCDM, Baixada Santista e Interior de São Paulo. Entre em contato!" />
+    <meta name="keywords" content="guincho em Santo André, guincho no ABCDM, guincho na Baixada Santista, guincho no interior de São Paulo, serviço de reboque em Santo André, remoção de veículos, transporte de veículos, transporte de carros especiais, transporte de veículos para exposição, transporte de veículos para eventos, guincho noturno Santo André, guincho Vila Marina" />
     <meta name="author" content="Guincho RF" />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#E51920" />
     <meta name="format-detection" content="telephone=yes" />
+    <meta name="geo.region" content="BR-SP" />
+    <meta name="geo.placename" content="Santo André" />
 
     <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website" />
@@ -36,6 +38,7 @@
     <meta name="twitter:image:alt" content="Guincho RF rebocando um veículo em Santo André" />
 
     <link rel="canonical" href="https://rfguinchos.vercel.app/" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
     <!-- Favicon -->
     <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -55,9 +58,15 @@
       {
         "@context": "https://schema.org",
         "@type": "AutoRepair",
+        "@id": "https://rfguinchos.vercel.app/#business",
         "name": "Guincho RF",
-        "description": "Serviço de reboque e transporte de veículos em Santo André - SP e região.",
+        "alternateName": "RF Guinchos",
+        "description": "Guincho e reboque em Santo André, ABCDM, Baixada Santista e Interior de São Paulo. Remoção e transporte de veículos, incluindo veículos especiais para exposições e eventos.",
+        "url": "https://rfguinchos.vercel.app/",
+        "image": "https://rfguinchos.vercel.app/images/og-guincho-rf.jpg",
+        "logo": "https://rfguinchos.vercel.app/images/logo-rf-guinchos.png",
         "telephone": "+55 11 96459-1355",
+        "currenciesAccepted": "BRL",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "R. Cel. Seabra, 417 - Vila Marina",
@@ -66,12 +75,137 @@
           "postalCode": "09176-000",
           "addressCountry": "BR"
         },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Santo André"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "ABCDM"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Baixada Santista"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Interior de São Paulo"
+          }
+        ],
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "5.0",
           "bestRating": "5",
           "reviewCount": "401"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços de guincho, reboque e transporte de veículos",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Guincho e reboque de veículos"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Remoção de veículos"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Transporte de veículos"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Transporte de veículos especiais para exposições e eventos"
+              }
+            }
+          ]
         }
+      }
+    </script>
+
+    <!-- WebSite Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://rfguinchos.vercel.app/#website",
+        "url": "https://rfguinchos.vercel.app/",
+        "name": "Guincho RF",
+        "inLanguage": "pt-BR",
+        "publisher": {
+          "@id": "https://rfguinchos.vercel.app/#business"
+        }
+      }
+    </script>
+
+    <!-- FAQ Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Como solicitar um guincho agora?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Basta chamar no WhatsApp (11) 96459-1355 ou ligar para o mesmo número. Informe onde você está e qual o problema com seu veículo para receber o orçamento e o prazo de atendimento."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é o horário de funcionamento?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O Guincho RF atende até às 23h30. Para atendimentos fora desse horário ou agendamentos, fale conosco pelo WhatsApp para verificar a disponibilidade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais regiões o Guincho RF atende?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Atendemos Santo André, ABCDM, Baixada Santista e Interior de São Paulo. Nossa base fica na Vila Marina, em Santo André - SP, na R. Cel. Seabra, 417. Informe o endereço pelo WhatsApp para confirmar a disponibilidade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vocês fazem transporte para outras cidades?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Realizamos transporte de veículos para outras cidades, como no atendimento de Santo André a Sorocaba citado por nossos clientes. Também atendemos a Baixada Santista e o Interior de São Paulo, com prazo e valor combinados pelo WhatsApp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vocês transportam veículos especiais para exposições e eventos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Realizamos o transporte de veículos especiais destinados a exposições e eventos, com cuidado, segurança e profissionalismo em cada operação. Fale conosco para combinar o veículo, o local e o prazo do transporte."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O atendimento é seguro para o meu veículo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Nossos clientes destacam a segurança e o cuidado com o veículo, além do profissionalismo e da cordialidade da equipe durante todo o atendimento."
+            }
+          }
+        ]
       }
     </script>
   </head>

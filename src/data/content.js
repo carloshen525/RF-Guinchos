@@ -2,13 +2,14 @@
   name: "Guincho RF",
   category: "Serviço de reboque",
   city: "Santo André",
-  fullLocation: "Santo André - SP e região",
+  fullLocation: "Santo André, ABCDM, Baixada Santista e Interior de São Paulo",
+  serviceArea: "Atendemos Santo André, ABCDM, Baixada Santista e Interior de São Paulo.",
   address: "R. Cel. Seabra, 417 - Vila Marina, Santo André - SP, 09176-000",
   neighborhood: "Vila Marina",
   phoneDisplay: "(11) 96459-1355",
   phoneRaw: "5511964591355",
   phoneCallUrl: "tel:+5511964591355",
-  whatsappUrl: "https://wa.me/5511964591355?text=Olá! Preciso de um guincho em Santo André ou região. Poderia me ajudar com um orçamento?",
+  whatsappUrl: "https://wa.me/5511964591355?text=Olá! Preciso de um guincho em Santo André, no ABCDM, na Baixada Santista ou no Interior de São Paulo. Poderia me ajudar com um orçamento?",
   googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=R.+Cel.+Seabra,+417+-+Vila+Marina,+Santo+André+-+SP,+09176-000",
   availability: "Aberto até às 23h30",
   rating: "5,0",
@@ -28,7 +29,7 @@ export const vehiclesServed = [
   {
     id: "reboque",
     name: "Reboque de veículos",
-    description: "Atendimento rápido e seguro para o seu veículo em Santo André e região.",
+    description: "Atendimento rápido e seguro para o seu veículo em Santo André, ABCDM, Baixada Santista e Interior de São Paulo.",
     image: "/images/vehicle-carros-novo.png",
     whatsappMsg: "Olá! Preciso de reboque em Santo André.",
   },
@@ -37,7 +38,7 @@ export const vehiclesServed = [
     name: "Remoção de veículos",
     description: "Remoção de veículos com pane ou acidentados, com cuidado e segurança.",
     image: "/images/vehicle-motos-novo.png",
-    whatsappMsg: "Olá! Preciso de remoção de veículo em Santo André/região.",
+    whatsappMsg: "Olá! Preciso de remoção de veículo em Santo André, ABCDM, Baixada Santista ou Interior de São Paulo.",
   },
   {
     id: "transporte",
@@ -45,6 +46,13 @@ export const vehiclesServed = [
     description: "Transporte de veículos para outras cidades, com atendimento combinado.",
     image: "/images/vehicle-utilitarios-novo.png",
     whatsappMsg: "Olá! Gostaria de informações sobre transporte de veículo.",
+  },
+  {
+    id: "exposicoes",
+    name: "Transporte para exposições e eventos",
+    description: "Transporte de veículos especiais para exposições e eventos, com cuidado, segurança e profissionalismo.",
+    image: "/images/galeria/exposicoes/exposicao-01.jpg",
+    whatsappMsg: "Olá! Gostaria de um orçamento para transporte de veículo especial para exposição ou evento.",
   },
   {
     id: "domicilio",
@@ -76,6 +84,24 @@ export const regionalCities = [
     isHub: false,
   },
   {
+    name: "ABCDM",
+    time: "Sob consulta",
+    note: "Atendimento em Santo André, São Bernardo do Campo, São Caetano do Sul, Diadema, Mauá, Ribeirão Pires e Rio Grande da Serra, conforme disponibilidade.",
+    isHub: false,
+  },
+  {
+    name: "Baixada Santista",
+    time: "Sob consulta",
+    note: "Guincho e transporte de veículos para Santos, São Vicente, Praia Grande, Guarujá e demais cidades da Baixada Santista, com valor combinado pelo WhatsApp.",
+    isHub: false,
+  },
+  {
+    name: "Interior de São Paulo",
+    time: "Sob consulta",
+    note: "Transporte de veículos para cidades do Interior de São Paulo, com prazo e valor definidos conforme o destino.",
+    isHub: false,
+  },
+  {
     name: "Outras localidades",
     time: "Sob consulta",
     note: "Consulte a disponibilidade de atendimento para o seu endereço pelo WhatsApp.",
@@ -92,7 +118,7 @@ export const serviceHighlights = [
 export const serviceDifferentials = [
   {
     title: "Atendimento rápido e eficiente",
-    desc: "Socorro ágil para quem precisa de reboque em Santo André e região.",
+    desc: "Socorro ágil para quem precisa de guincho em Santo André, no ABCDM, na Baixada Santista ou no Interior de São Paulo.",
     icon: "Clock",
   },
   {
@@ -158,6 +184,70 @@ export const galleryPhotos = [
     width: 1600,
     height: 1200,
   },
+  {
+    src: "/images/galeria/exposicoes/exposicao-01.jpg",
+    alt: "Transporte de veículo especial para exposição realizado pela Guincho RF: coupé azul clássico sobre plataforma",
+    caption: "Clássico azul em transporte para exposição",
+    width: 1280,
+    height: 960,
+    exhibition: true,
+  },
+  {
+    src: "/images/galeria/exposicoes/exposicao-02.jpg",
+    alt: "Transporte de veículo especial para exposição realizado pela Guincho RF: sedã clássico bege em via residencial",
+    caption: "Sedã clássico em transporte",
+    width: 1600,
+    height: 1200,
+    exhibition: true,
+  },
+  {
+    src: "/images/galeria/exposicoes/exposicao-03.jpg",
+    alt: "Transporte de veículo especial para exposição realizado pela Guincho RF: picape vermelha F250 em reboque",
+    caption: "Picape F250 em reboque",
+    width: 1280,
+    height: 960,
+    exhibition: true,
+  },
+  {
+    src: "/images/galeria/exposicoes/exposicao-04.jpg",
+    alt: "Transporte de veículo especial para exposição realizado pela Guincho RF: clássico roxo em transporte para evento",
+    caption: "Clássico roxo para evento",
+    width: 1280,
+    height: 960,
+    exhibition: true,
+  },
+  {
+    src: "/images/galeria/exposicoes/exposicao-05.jpg",
+    alt: "Transporte de veículo especial para exposição realizado pela Guincho RF: clássico verde em transporte rodoviário",
+    caption: "Clássico verde em transporte rodoviário",
+    width: 1599,
+    height: 899,
+    exhibition: true,
+  },
+  {
+    src: "/images/galeria/exposicoes/exposicao-06.jpg",
+    alt: "Transporte de veículo especial para exposição realizado pela Guincho RF: buggy esportivo em reboque",
+    caption: "Buggy esportivo em reboque",
+    width: 1600,
+    height: 1200,
+    exhibition: true,
+  },
+  {
+    src: "/images/galeria/exposicoes/exposicao-07.jpg",
+    alt: "Transporte de veículo especial para exposição realizado pela Guincho RF: conversível vermelho clássico em transporte",
+    caption: "Conversível vermelho em transporte",
+    width: 1280,
+    height: 960,
+    exhibition: true,
+  },
+  {
+    src: "/images/galeria/exposicoes/exposicao-08.jpg",
+    alt: "Transporte de veículo especial para exposição realizado pela Guincho RF: hatch clássico azul em remoção",
+    caption: "Hatch clássico em remoção",
+    width: 1600,
+    height: 1200,
+    exhibition: true,
+  },
 ];
 
 export const reviews = [
@@ -191,14 +281,19 @@ export const faqs = [
       "O Guincho RF atende até às 23h30. Para atendimentos fora desse horário ou agendamentos, fale conosco pelo WhatsApp para verificar a disponibilidade.",
   },
   {
-    question: "Vocês atendem em Santo André e região?",
+    question: "Quais regiões o Guincho RF atende?",
     answer:
-      "Sim. Nossa base fica na Vila Marina, em Santo André - SP, na R. Cel. Seabra, 417. Para outras localidades, consulte a disponibilidade pelo WhatsApp.",
+      "Atendemos Santo André, ABCDM, Baixada Santista e Interior de São Paulo. Nossa base fica na Vila Marina, em Santo André - SP, na R. Cel. Seabra, 417. Informe o endereço pelo WhatsApp para confirmar a disponibilidade.",
   },
   {
     question: "Vocês fazem transporte para outras cidades?",
     answer:
-      "Sim. Realizamos transporte de veículos para outras cidades, como no atendimento de Santo André a Sorocaba citado por nossos clientes. Consulte o destino e a disponibilidade pelo WhatsApp.",
+      "Sim. Realizamos transporte de veículos para outras cidades, como no atendimento de Santo André a Sorocaba citado por nossos clientes. Também atendemos a Baixada Santista e o Interior de São Paulo, com prazo e valor combinados pelo WhatsApp.",
+  },
+  {
+    question: "Vocês transportam veículos especiais para exposições e eventos?",
+    answer:
+      "Sim. Realizamos o transporte de veículos especiais destinados a exposições e eventos, com cuidado, segurança e profissionalismo em cada operação. Fale conosco para combinar o veículo, o local e o prazo do transporte.",
   },
   {
     question: "O atendimento é seguro para o meu veículo?",
